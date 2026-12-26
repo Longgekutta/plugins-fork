@@ -558,3 +558,10 @@ To see what the workflow would decide for a pull request without merging it, run
 ## License
 
 MIT
+
+---
+
+> **FORK NOTICE（这不是我们的原创仓库）**
+> 本仓库是 `cursor/plugins` 的只读镜像 fork，仅用于学习与追踪上游。
+> 上游作者与 License 以原仓库为准：<https://github.com/cursor/plugins>
+> 仓库名末尾的 `-fork` 标记即为来源提示；如需采用请以原仓库为准。
